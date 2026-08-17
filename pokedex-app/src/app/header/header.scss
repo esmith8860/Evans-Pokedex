@@ -1,0 +1,19 @@
+.main-header {
+    background-color: var(--mat-sys-primary);
+    color: yellow;
+    padding: 0 6px;
+    position: relative;
+    justify-content: center;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, .3);
+    z-index: 9;
+
+    .branding {
+        display: flex;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        margin: auto 0;
+        line-height: 50px;
+        padding: 0 64px 0 8px;
+    }
+}
