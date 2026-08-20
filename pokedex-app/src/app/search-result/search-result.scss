@@ -1,0 +1,28 @@
+.pokemonresult {
+    padding: 0 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .example-card {
+        width: 400px;
+        max-width: 400px;
+
+        .horizontal {
+            display: flex;
+            width: 100%;
+            
+            img {
+                flex: 1 1 0;
+                width: 100%;
+                height: auto;
+            }
+        }
+    }
+    
+    .example-header-image {
+        background-image: url("/images/water-type.png");
+        background-size: cover;
+    }
+}
+
