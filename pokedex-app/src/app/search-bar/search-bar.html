@@ -14,9 +14,9 @@
     <div class="branding">
         <mat-form-field appearance="outline">
             <mat-label>Search Pokemon</mat-label>
-            <input matInput placeholder="Gotta Catch 'Em All!">
+            <input type="text" #pokemonInput matInput placeholder="Gotta Catch 'Em All!" (keyup.enter)="fetchData(pokemonInput.value)">
             <mat-icon matSuffix>search</mat-icon>
         </mat-form-field>
-        <button matButton="elevated">Search</button>
+        <button matButton="elevated" (click)="fetchData(pokemonInput.value)">Search</button>
     </div>
 </div>

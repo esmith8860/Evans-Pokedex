@@ -1,5 +1,5 @@
 <app-header />
 
-<app-search-bar />
+<app-search-bar (newResult)="onNewResult($event)" />
 
-<app-search-result />
+<app-search-result [pokemonData]="currentPokemon" />
