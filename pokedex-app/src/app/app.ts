@@ -21,4 +21,9 @@ import {MatCardModule} from '@angular/material/card';
 })
 export class App {
   protected readonly title = signal('pokedex-app');
+  currentPokemon: any = null;
+
+  onNewResult(data:  any) {
+    this.currentPokemon = data; // replaces old result on new search
+  }
 }
