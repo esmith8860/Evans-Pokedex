@@ -7,22 +7,28 @@
         display: flex;
         overflow: hidden;
         justify-content: center;
+        align-items: center;
         text-overflow: ellipsis;
         white-space: nowrap;
         margin: auto 0;
-        line-height: 50px;
-        padding: 0 64px 0 8px;
+        padding: 6px 8px;
+
+        .mat-mdc-form-field-bottom-align::before {
+            display: none;
+        }
     }
 }
 
 .pokeball {
-    padding: 0 6px;
+    padding: 24px 6px;
     display: flex;
     justify-content: center;
     align-items: center;
 
     .example-card {
         max-width: 400px;
+        margin-top: 0;
+        margin-bottom: 0;
         display: flex;
         justify-content: center;
     }

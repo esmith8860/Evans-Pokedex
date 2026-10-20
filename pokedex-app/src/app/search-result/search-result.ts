@@ -18,21 +18,4 @@ import { MatCardModule } from '@angular/material/card';
 })
 export class SearchResult {
   @Input() pokemonData: any = null;
-  /*
-  fetchData (){
-    this.httpClient.get('https://pokeapi.co/api/v2/pokemon/squirtle').subscribe((data: any) => {
-      console.log(data);
-      this.data = data;
-    });
-  }
-  */
-
-  /*
-  fetchData (){
-    this.httpClient.get('https://jsonplaceholder.typicode.com/posts').subscribe((data: any) => {
-      console.log(data);
-      this.data = data;
-    });
-  }
-  */
 }
