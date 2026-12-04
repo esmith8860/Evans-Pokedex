@@ -1,5 +1,5 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+//import { RouterOutlet } from '@angular/router';
 import { Header } from './header/header';
 import { SearchBar } from './search-bar/search-bar';
 import { SearchResult } from './search-result/search-result';
@@ -9,7 +9,7 @@ import {MatCardModule} from '@angular/material/card';
 @Component({
   selector: 'app-root',
   imports: [
-    RouterOutlet,
+    //RouterOutlet,
     Header,
     SearchBar,
     SearchResult,

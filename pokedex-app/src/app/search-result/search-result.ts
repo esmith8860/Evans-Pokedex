@@ -1,4 +1,3 @@
-import { HttpClient, HttpClientModule } from '@angular/common/http';
 import { Component , inject, OnInit, EventEmitter, Input, Output } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import {MatButtonModule} from '@angular/material/button';
@@ -10,8 +9,7 @@ import { MatCardModule } from '@angular/material/card';
   imports: [
     CommonModule,
     MatButtonModule,
-    MatCardModule,
-    HttpClientModule
+    MatCardModule
   ],
   templateUrl: './search-result.html',
   styleUrl: './search-result.scss',
